@@ -1,0 +1,15 @@
+{
+  "name": "dsh-go-voice-studio",
+  "version": "0.2.2",
+  "title": {
+    "zh": "语音工坊",
+    "en": "Voice Studio"
+  },
+  "summary": {
+    "zh": "在 dsh-go 手机 App 里把 txt / md / docx 文件合成为带内嵌字幕的 MP3 音频，存到手机上随时听。内置 6 个中文音色，完成后生成 MP3 和同名 LRC 文件。0.2.2：倍速滑块拖动时数字会跟着变化。",
+    "en": "Turn txt / md / docx files into MP3 audio with embedded lyrics from the dsh-go phone app. Built-in Chinese voices, outputs MP3 + LRC sidecar files. 0.2.2: dragging the rate slider now updates the displayed value live."
+  },
+  "category": "media",
+  "screenshots": [],
+  "homepage": "https://github.com/ccch1mneyyy/dsh-Go/tree/main/plugins/dsh-go-voice-studio"
+}
