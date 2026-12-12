@@ -10,6 +10,13 @@
     "zh": "删除全部归档会话的 DSH-Go 插件"
   },
   "category": "tools",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "删除归档",
+    "会话清理"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/Zixuiu/dshgo-delete-archived"
 }
